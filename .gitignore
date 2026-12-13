@@ -1,0 +1,4 @@
+output/
+*.nwa
+*.o
+*.ppm
